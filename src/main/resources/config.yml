@@ -1,0 +1,18 @@
+# Configuracion de FacuVanish
+
+opciones:
+  # Activa o desactiva el vuelo automaticamente al entrar/salir de vanish
+  vuelo-automatico: true
+  # Evita que los jugadores en vanish recojan items del suelo
+  bloquear-recoger-items: true
+
+mensajes:
+  prefijo: "&a&lVANISH &8» "
+  sin-permiso: "&cNo tienes permiso para usar este comando."
+  solo-jugadores: "&cUsa /facuvanich <jugador> desde la consola."
+  jugador-no-conectado: "&cEse jugador no esta conectado."
+  activado: "&fAhora eres &ainvisible &fpara los demas."
+  desactivado: "&fAhora eres &cvisible &fde nuevo."
+  activado-otro: "&fActivaste el vanish para &e%player%&f."
+  desactivado-otro: "&fDesactivaste el vanish para &e%player%&f."
+  recargado: "&aConfiguracion recargada correctamente."
