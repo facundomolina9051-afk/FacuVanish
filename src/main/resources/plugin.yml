@@ -1,0 +1,21 @@
+name: FacuVanish
+version: 1.0.0
+main: com.facumc.facuvanish.FacuVanish
+api-version: '1.20'
+author: funicono
+description: Plugin sencillo de vanish para FACUMC
+
+commands:
+  vanish:
+    description: Activa o desactiva el modo invisible
+    aliases: [v]
+    permission: facuvanish.use
+    permission-message: "&cNo tienes permiso para usar este comando."
+
+permissions:
+  facuvanish.use:
+    description: Permite usar el comando /vanish
+    default: op
+  facuvanish.see:
+    description: Permite ver a los jugadores que estan en vanish
+    default: op
